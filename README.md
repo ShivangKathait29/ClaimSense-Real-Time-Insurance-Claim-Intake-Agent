@@ -1,4 +1,4 @@
-# ClaimSense: Real-Time Multimodal Insurance Claim Intake Agent
+# ClaimSense: Real-Time Insurance Claim Intake Agent
 
 An insurance claim agent that can talk, listen, see damage through your camera, and draw incident sketches while the conversation continues. Built with Gemini 3.8 Live, with an optional live avatar for synchronized voice and video.
 
